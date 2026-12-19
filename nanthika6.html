@@ -1,0 +1,175 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FindoraX</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 0;
+            background-color:lavender;
+            color: black;
+            font-family: "Times New Roman", serif;
+            text-align: center;
+        }
+
+        /* Logo section */
+        .logo-box {
+            width: 160px;
+            height: 160px;
+            margin: 27px auto 0;
+            background-color: transparent;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .logo {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+        }
+
+        /* Main heading */
+        h1 {
+            font-size: 29px;
+            font-weight: bold;
+            margin: 20px 0 17px;
+        }
+
+        /* Description */
+        .description {
+            font-size: 15px;
+            line-height: 17px;
+            margin: 0 auto;
+            padding: 0 10px;
+        }
+
+        hr {
+            width: 460px;
+            max-width: 80%;
+            margin: 14px auto 35px;
+            border: none;
+            border-top: 1px solid #bcbcc5;
+        }
+
+        /* Three images */
+        .image-container {
+            display: flex;
+            width: 100%;
+            gap: 4px;
+            padding: 0 7px;
+        }
+
+        .image-container img {
+            width: calc((100% - 8px) / 3);
+            height: 282px;
+            object-fit: cover;
+            border-radius: 14px;
+            display: block;
+        }
+
+        /* Start button */
+        .start-button {
+            display: inline-block;
+            margin-top: 22px;
+            padding: 11px 32px;
+            background-color: purple;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            font-family: "Times New Roman", serif;
+            font-size: 16px;
+            text-decoration: none;
+            cursor: pointer;
+        }
+
+        .start-button:hover {
+            background-color: purple;
+            color: white;
+        }
+
+        /* Mobile layout */
+        @media (max-width: 600px) {
+            .logo-box {
+                width: 200px;
+                height: 200px;
+                margin-top: 20px;
+            }
+
+            .logo {
+                width: 180px;
+                height: 180px;
+            }
+
+            h1 {
+                font-size: 23px;
+                padding: 0 10px;
+            }
+
+            .description {
+                font-size: 14px;
+                line-height: 20px;
+            }
+
+            .image-container {
+                flex-direction: column;
+                gap: 12px;
+                padding: 0 12px;
+            }
+
+            .image-container img {
+                width: 100%;
+                height: 220px;
+            }
+
+            hr {
+                margin-bottom: 25px;
+            }
+
+            .start-button {
+                margin-bottom: 25px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="logo-box">
+        <img src="c:\Users\ELCOT\Downloads\WhatsApp Image 2026-10-17 at 8.11.13 PM.jpeg"
+             alt="FindoraX Logo"
+             class="logo">
+    </div>
+
+    <h1>FIND YOUR FILES FIND YOUR WAY</h1>
+
+    <p class="description">
+        Our web enhance organization, efficiency, collaboration, and data security<br>
+        in both digital and physical environments.<br>
+        It allow you to group related files or documents together, making it easier to locate specific items quickly.
+    </p>
+
+    <hr>
+
+    <div class="image-container">
+        <img src="c:\Users\ELCOT\Downloads\WhatsApp Image 2026-10-17 at 7.23.41 PM.jpeg" alt="Organized Documents">
+
+        <img src="c:\Users\ELCOT\Downloads\WhatsApp Image 2026-10-17 at 7.23.42 PM.jpeg" alt="Document Checklist">
+
+        <img src="c:\Users\ELCOT\Downloads\WhatsApp Image 2026-10-17 at 7.23.41 PM (1).jpeg" alt="Mobile Reminders">
+    </div>
+
+    <a href="nanthika3.html" class="start-button">Start</a>
+
+</body>
+</html>
